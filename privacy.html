@@ -43,19 +43,20 @@ footer { margin-top:2.5rem; color:var(--muted); font-size:.9rem; }
 <strong>App:</strong> ExoDrift: Space Survival (Android, package <code>com.unaklo.exodrift</code>)<br>
 <strong>Publisher:</strong> Unaklo Studio ("we", "us"), Georgia<br>
 <strong>Contact:</strong> unaklostudio@gmail.com</p>
-<p>This policy explains what information the game <strong>ExoDrift: Space Survival</strong> (the "Game") handles when you play it, who receives it, and what choices you have. In short: the Game has no servers or user accounts of our own, and we never ask you for your name, e-mail address or phone number. Some information is processed by Google services that the Game uses — <strong>Google AdMob</strong> (ads) and <strong>Google Play Games Services</strong> (online leaderboards and cloud save) — as described below.</p>
+<p>This policy explains what information the game <strong>ExoDrift: Space Survival</strong> (the "Game") handles when you play it, who receives it, and what choices you have. In short: the Game has no servers or user accounts of our own, and we never ask you for your name, e-mail address or phone number. Some information is processed by Google services that the Game uses — <strong>Google AdMob</strong> (ads), <strong>Google Analytics for Firebase</strong> (game statistics) and <strong>Google Play Games Services</strong> (online leaderboards and cloud save) — as described below.</p>
 <h3>1. At a glance</h3>
 <div class="tablewrap"><table>
 <thead><tr><th>What</th><th>Where it goes</th><th>Why</th></tr></thead>
 <tbody>
-<tr><td>Game progress and settings (gems, upgrades, distance records, volume…)</td><td>Your device; if you sign in to Play Games, also your own Google account (cloud save, see section 4)</td><td>To save and restore your game</td></tr>
+<tr><td>Game progress and settings (gems, upgrades, distance records, volume…)</td><td>Your device; if you sign in to Play Games, also your own Google account (cloud save, see section 5)</td><td>To save and restore your game</td></tr>
 <tr><td>Advertising and technical data (see section 3)</td><td>Google (AdMob)</td><td>To show and measure ads, and to prevent fraud</td></tr>
-<tr><td>Your Play Games profile and your run distances (optional, see section 4)</td><td>Google Play Games Services</td><td>Online leaderboards</td></tr>
-<tr><td>A feedback e-mail (only if you choose to send one, see section 5)</td><td>From your own e-mail app to us</td><td>To answer you and fix bugs</td></tr>
-<tr><td>A check for updates and service notices (see section 6)</td><td>Our website, hosted by GitHub</td><td>To tell you about new versions and problems</td></tr>
+<tr><td>Game statistics: how the Game is played (see section 4)</td><td>Google (Google Analytics for Firebase)</td><td>To balance and improve the Game</td></tr>
+<tr><td>Your Play Games profile and your run distances (optional, see section 5)</td><td>Google Play Games Services</td><td>Online leaderboards</td></tr>
+<tr><td>A feedback e-mail (only if you choose to send one, see section 6)</td><td>From your own e-mail app to us</td><td>To answer you and fix bugs</td></tr>
+<tr><td>A check for updates and service notices (see section 7)</td><td>Our website, hosted by GitHub</td><td>To tell you about new versions and problems</td></tr>
 </tbody></table></div>
 <h3>2. Information stored on your device</h3>
-<p>The Game keeps a save file on your device. It contains your gems, upgrades, distance records, daily-task and galaxy-map progress, settings (music and sound volume, vibration, colour theme) and, if you use the leaderboards, that you have signed in to take part and the last best distance sent to them. We do not receive this file. It is deleted when you uninstall the Game or clear its storage. Android backup is switched off for the Game. Your progress is copied to the cloud only if you sign in to Google Play Games (see section 4); without signing in, it will not be restored on a new phone or after reinstalling.</p>
+<p>The Game keeps a save file on your device. It contains your gems, upgrades, distance records, daily-task and galaxy-map progress, settings (music and sound volume, vibration, colour theme) and, if you use the leaderboards, that you have signed in to take part and the last best distance sent to them. We do not receive this file. It is deleted when you uninstall the Game or clear its storage. Android backup is switched off for the Game. Your progress is copied to the cloud only if you sign in to Google Play Games (see section 5); without signing in, it will not be restored on a new phone or after reinstalling.</p>
 <h3>3. Ads (Google AdMob)</h3>
 <p>The Game is free to play and shows ads through <strong>Google AdMob</strong> (Google Mobile Ads SDK). The only ads are optional <strong>rewarded videos</strong> that you choose to watch — for bonus gems or ship upgrades, to continue after a game over, or to call a helper ship.</p>
 <p>When an ad is requested or shown, Google's SDK automatically processes:</p>
@@ -67,7 +68,18 @@ footer { margin-top:2.5rem; color:var(--muted); font-size:.9rem; }
 </ul>
 <p>Google uses this data to show and measure ads, for analytics, and to prevent fraud and abuse. It is sent over encrypted connections and handled by Google under <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a>; see also <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses information from apps that use its services</a>. We do not receive your personal data from Google; we only see aggregated ad reports. We do not link the advertising ID to your name, e-mail address or any other identifier.</p>
 <p><strong>Your choices.</strong> In the European Economic Area, the United Kingdom and Switzerland, the Game first shows Google's consent form so you can decide whether ads may be personalised using your data. You can change your choice at any time in the Game under <strong>Settings → Privacy options</strong> (shown where Google requires it). If you do not consent, you may still see ads, but they will be limited and not personalised.  On your phone you can also reset or delete your advertising ID (Android Settings → Privacy → Ads; the path varies by device) and manage ad personalisation in <a href="https://adssettings.google.com/" rel="noopener">Google's ad settings</a>. The Game is not directed to children, and its ad settings are configured for an audience aged 13 and over.</p>
-<h3>4. Google Play Games Services (online leaderboards and cloud save)</h3>
+<h3>4. Game statistics (Google Analytics for Firebase)</h3>
+<p>To understand how the Game is played, where players get stuck and what to improve, the Game uses <strong>Google Analytics for Firebase</strong>. It sends Google:</p>
+<ul>
+<li>an <strong>app instance ID</strong> (a random identifier for this installation of the Game) and the <strong>Android advertising ID</strong>, if your device provides one;</li>
+<li><strong>device and app information</strong>, such as the device model, operating-system version, language, Game version and how the Game was installed (the Google Play install referrer);</li>
+<li>your <strong>approximate location</strong> (such as country and city), which Google works out from your IP address; Google Analytics does not store the address;</li>
+<li><strong>app use</strong>, such as first opening, sessions, screens shown and updates;</li>
+<li><strong>gameplay events</strong>: a run starting; how it ended (cause, sector, distance, flying time, continues used, gems held); new sectors reached; rewarded videos watched; and gems earned or spent.</li>
+</ul>
+<p>We never send your name, e-mail address, Play Games profile or anything you type, and we do not use these statistics to identify you. We have switched off Google Analytics' optional data-sharing settings. Google handles the data under <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a>; see also <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses information from apps that use its services</a>. Detailed statistics are deleted at the latest 14 months after you last played; totals that do not identify anyone may be kept longer.</p>
+<p><strong>Your choices.</strong> You can reset or delete your advertising ID (Android Settings → Privacy → Ads; the path varies by device). Uninstalling the Game stops the collection.</p>
+<h3>5. Google Play Games Services (online leaderboards and cloud save)</h3>
 <p>Online leaderboards and cloud save are <strong>optional</strong>; the Game works fully without them. When the Game starts, Google Play Games on your phone may sign you in automatically (depending on your Play Games settings). The Game itself does not use your profile, send scores or save to the cloud until you tap <strong>SIGN IN</strong>. If you do, Play Games signs you in with your Google account, and the Game uses <strong>Google Play Games Services</strong> to show the Daily, Weekly and All-Time leaderboards of distance travelled (in light-years) on its own leaderboard screen. On later launches Play Games may sign you in automatically; you can manage this in your phone's Google settings or your Play Games profile. You can stop the Game using your account at any time with <strong>Settings → Account → UNLINK</strong>.</p>
 <ul>
 <li>Google shares your Play Games player profile (player ID, Play Games name and avatar) with the Game.</li>
@@ -78,58 +90,61 @@ footer { margin-top:2.5rem; color:var(--muted); font-size:.9rem; }
 <li>We do not receive your e-mail address or other Google account details.</li>
 </ul>
 <p>Google handles this data under its own terms and privacy policy. You can manage or delete your Play Games data through your Play Games profile or your Google Account. Without signing in, your progress and records stay on your device only.</p>
-<h3>5. Feedback e-mail (only if you choose to send one)</h3>
+<h3>6. Feedback e-mail (only if you choose to send one)</h3>
 <p><strong>Settings → FEEDBACK</strong> opens <em>your own</em> e-mail app with a message addressed to unaklostudio@gmail.com. The Game itself sends nothing: you can read, edit or delete the text, and then send it or cancel. The message contains what you type. If you leave <strong>Attach device info</strong> switched on, it also contains the game version, device model, operating-system version, screen size, graphics (GPU) name, language setting, engine version and your best distance, so that we can reproduce bugs; you can switch this off. When you press send, we can see your e-mail address and everything in the message. We use it only to read your report and reply, we do not share or sell it, and we delete it within 12 months after the matter is resolved.</p>
-<h3>6. Update and service notices</h3>
+<h3>7. Update and service notices</h3>
 <p>When the Game starts (and sometimes when you return to it after a long break), it downloads a small status file from our website, <code>unaklostudio.github.io</code>, which is hosted by <strong>GitHub Pages</strong>. The file tells the Game whether a new version is available, whether we have a message for players, or whether the Game is temporarily under maintenance. The Game sends nothing about you or your progress with this request. As with any visit to a website, GitHub receives your device's <strong>IP address</strong> and basic technical details of the request, and logs the IP address for security purposes, as described in the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub General Privacy Statement</a>. We do not receive these logs. If the file cannot be loaded, the Game simply starts as usual.</p>
-<h3>7. What the Game does not do</h3>
+<h3>8. What the Game does not do</h3>
 <ul>
 <li>It has no account or registration, and no server of our own.</li>
-<li>It does not request any location permission and does not read GPS or network location from your phone (Google's ad SDK may estimate your approximate location from your IP address, see section 3).</li>
+<li>It does not request any location permission and does not read GPS or network location from your phone (Google's ad and analytics services may estimate your approximate location from your IP address, see sections 3 and 4).</li>
 <li>It does not access your phone number, calls, SMS, contacts, photos, files, microphone or camera.</li>
 <li>It has no chat and no user-generated content shared with other players.</li>
 <li>It contains no purchases in this version, so it handles no payment information.</li>
-<li>It contains no analytics or crash-reporting service of our own beyond what is described in sections 3 and 4.</li>
+<li>It uses no analytics or crash-reporting services other than the Google services described in sections 3, 4 and 5.</li>
 <li>We do not sell your personal data.</li>
 </ul>
-<h3>8. Permissions</h3>
+<h3>9. Permissions</h3>
 <ul>
-<li><strong>INTERNET</strong> and <strong>ACCESS_NETWORK_STATE</strong> — to load ads, leaderboards and update notices.</li>
+<li><strong>INTERNET</strong> and <strong>ACCESS_NETWORK_STATE</strong> — to load ads, leaderboards and update notices, and to send game statistics.</li>
 <li><strong>VIBRATE</strong> — for vibration feedback (you can switch it off in Settings).</li>
-<li><strong>Advertising ID</strong> (<code>com.google.android.gms.permission.AD_ID</code>) — lets Google's ad SDK read the Android advertising ID.</li>
+<li><strong>Advertising ID</strong> (<code>com.google.android.gms.permission.AD_ID</code>) — lets Google's ad and analytics SDKs read the Android advertising ID.</li>
+<li><strong>Ad Services</strong> (<code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code>) and <strong>install referrer</strong> (<code>BIND_GET_INSTALL_REFERRER_SERVICE</code>) — added by Google Analytics: access to the advertising ID and ad attribution on newer Android versions, and how the Game was installed from Google Play.</li>
 <li><strong>READ_BASIC_PHONE_STATE</strong> — added by Google's ad SDK: read-only basic phone information, such as the mobile network type and software version. It does not give access to your phone number, calls or contacts.</li>
 <li><strong>WAKE_LOCK</strong> and <strong>FOREGROUND_SERVICE</strong> — added by Android's WorkManager library, which the included SDKs use to finish background tasks.</li>
 </ul>
 <p>None of these permissions gives access to your location, camera, microphone, contacts or files.</p>
-<h3>9. Legal bases (EEA and UK)</h3>
-<p>Where the GDPR or UK GDPR applies, we rely on: <strong>your consent</strong> (personalised ads and, where required, access to information on your device, via Google's consent form); and <strong>legitimate interests / performance of the service</strong> (running the features you use, such as leaderboards and cloud save you choose to join, answering your messages, and keeping the Game secure).</p>
-<h3>10. Sharing</h3>
-<p>We do not sell personal data, and we share nothing ourselves except what you send us by e-mail. Data described in sections 3 and 4 is collected by Google's SDKs and processed by Google. We may disclose information if the law requires it. Google Play and AdMob give us aggregated statistics (installs, crashes, ad revenue) that do not identify you. Under some US state privacy laws, ad-related data processing may count as "sale" or "sharing" for targeted advertising; where Google offers a US privacy choice in the Game, or via resetting or deleting your advertising ID, you can opt out.</p>
-<h3>11. Retention</h3>
+<h3>10. Legal bases (EEA and UK)</h3>
+<p>Where the GDPR or UK GDPR applies, we rely on: <strong>your consent</strong> (personalised ads and, where required, access to information on your device, via Google's consent form); and <strong>legitimate interests / performance of the service</strong> (running the features you use, such as leaderboards and cloud save you choose to join, answering your messages, understanding how the Game is used so that we can improve it, and keeping the Game secure).</p>
+<h3>11. Sharing</h3>
+<p>We do not sell personal data, and we share nothing ourselves except what you send us by e-mail. Data described in sections 3, 4 and 5 is collected by Google's SDKs and processed by Google. We may disclose information if the law requires it. Google Play, AdMob and Google Analytics give us statistics (installs, crashes, ad revenue, gameplay) that do not identify you. Under some US state privacy laws, ad-related data processing may count as "sale" or "sharing" for targeted advertising; where Google offers a US privacy choice in the Game, or via resetting or deleting your advertising ID, you can opt out.</p>
+<h3>12. Retention</h3>
 <ul>
 <li>Game data on your device: until you uninstall the Game or clear its data.</li>
 <li>Feedback e-mails: up to 12 months after the matter is resolved.</li>
+<li>Game statistics (Google Analytics): detailed data at the latest 14 months after you last played; totals that do not identify anyone may be kept longer.</li>
 <li>Data held by Google (ads, Play Games leaderboards and cloud save): according to Google's own retention rules and your Google Account settings.</li>
 <li>Website request logs held by GitHub (update and service notices): according to GitHub's own rules.</li>
 </ul>
 <p>We keep no other user data.</p>
-<h3 id="delete">12. Deleting your data</h3>
+<h3 id="delete">13. Deleting your data</h3>
 <p>We operate no user accounts and no servers, so there is no account for us to delete. You can remove your data like this:</p>
 <ol>
 <li><strong>Game data on your device:</strong> uninstall the Game, or open Android Settings → Apps → ExoDrift → Storage → Clear data.</li>
 <li><strong>Feedback e-mails:</strong> write to unaklostudio@gmail.com with the subject "Delete my data". We delete your messages within 30 days.</li>
 <li><strong>Google Play Games data (leaderboard scores and cloud save):</strong> delete it through your Play Games profile or your Google Account. Uninstalling the Game or clearing its storage does not delete the cloud copy.</li>
 <li><strong>Ad data:</strong> reset or delete your advertising ID in Android settings; manage ad personalisation in Google's ad settings; in the EEA/UK/Switzerland change your consent under Settings → Privacy options in the Game.</li>
+<li><strong>Game statistics:</strong> uninstalling the Game stops the collection. The statistics are not linked to your name or e-mail address, so we usually cannot tell which records are yours; the detailed ones are deleted automatically (see section 12).</li>
 </ol>
-<h3>13. Your rights</h3>
-<p>Depending on where you live (for example under the GDPR/UK GDPR, California's CCPA/CPRA and other US state laws, or Georgian law on personal-data protection), you may have the right to access, correct, delete, restrict or object to the processing of your personal data, to data portability, to withdraw consent at any time, to opt out of sale/sharing or targeted advertising, and not to be treated unfairly for using these rights. To use them, e-mail unaklostudio@gmail.com; we answer within 30 days (or the period the law requires). Because we hold almost no personal data, many requests are best made to Google, which holds the ad and Play Games data. You may also complain to your local data-protection authority.</p>
-<h3>14. Children</h3>
+<h3>14. Your rights</h3>
+<p>Depending on where you live (for example under the GDPR/UK GDPR, California's CCPA/CPRA and other US state laws, or Georgian law on personal-data protection), you may have the right to access, correct, delete, restrict or object to the processing of your personal data, to data portability, to withdraw consent at any time, to opt out of sale/sharing or targeted advertising, and not to be treated unfairly for using these rights. To use them, e-mail unaklostudio@gmail.com; we answer within 30 days (or the period the law requires). Because we hold almost no personal data, many requests are best made to Google, which holds the ad, statistics and Play Games data. You may also complain to your local data-protection authority.</p>
+<h3>15. Children</h3>
 <p>The Game is intended for players aged <strong>13 and over</strong> and is not directed to children under 13. In some countries the age at which you can consent to data processing is higher (up to 16); in those countries, younger players need a parent's or guardian's permission. We do not knowingly collect personal data from children. If you believe a child has sent us personal data (for example in a feedback e-mail), contact us and we will delete it.</p>
-<h3>15. Security and international transfers</h3>
+<h3>16. Security and international transfers</h3>
 <p>We run no servers. Google's SDKs send data over encrypted connections, and the status file is downloaded over an encrypted (HTTPS) connection. Google and GitHub may process data in countries other than your own, under their own safeguards.</p>
-<h3>16. Changes to this policy</h3>
+<h3>17. Changes to this policy</h3>
 <p>We may update this policy when the Game changes (for example, if we add purchases or new features). The new version will be published at this address with a new effective date.</p>
-<h3>17. Contact</h3>
+<h3>18. Contact</h3>
 <p>Unaklo Studio, Georgia — <strong>unaklostudio@gmail.com</strong></p>
 </section>
 <footer><p><a href="#top">&uarr; Top</a></p></footer>
